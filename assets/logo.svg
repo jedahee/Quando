@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Quando">
+  <title>Quando</title>
+  <defs>
+    <linearGradient id="q-bg" x1="6" y1="4" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a77cff"/>
+      <stop offset=".45" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#3f138c"/>
+    </linearGradient>
+    <radialGradient id="q-glow" cx="0" cy="0" r="1" gradientTransform="translate(16 12) rotate(42) scale(42)">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="q-ring" x1="20" y1="14" x2="43" y2="47" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8e0ff"/>
+    </linearGradient>
+    <linearGradient id="q-tick" x1="24" y1="27" x2="40" y2="37" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8affd2"/>
+      <stop offset="1" stop-color="#28d99a"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#q-bg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#q-glow)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" fill="none" stroke="#ffffff" stroke-opacity=".18"/>
+  <circle cx="30" cy="30" r="14.5" fill="none" stroke="url(#q-ring)" stroke-width="7"/>
+  <path d="M40.2 40.2 48.8 48.8" fill="none" stroke="url(#q-ring)" stroke-width="7" stroke-linecap="round"/>
+  <path d="m23.4 30.2 5.2 5.2 10.4-10.4" fill="none" stroke="url(#q-tick)" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
