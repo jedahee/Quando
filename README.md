@@ -3,6 +3,10 @@
 Landing de venta de Quando (web de citas para peluquerías, clínicas, talleres y negocios con cita
 previa). Es más corta que la de Komandi, con el embudo **folleto → QR → landing → demo gratis**.
 
+- **En producción**: <https://jedahee.github.io/Quando/>
+- **Demo gratis**: <https://jedahee.github.io/Quando/demo/>
+- **Repo**: `jedahee/Quando` (GitHub Pages, rama `main`, raíz del repo).
+
 ## Estructura
 
     index.html              ← landing (secciones: hero con vídeo, negocios, beneficios, cómo funciona,
@@ -84,5 +88,19 @@ Son los mismos que los de Komandi sustituyendo el nombre por «quando».
 
 ## Cómo se relanza a producción
 
-La landing es estática. Tras regenerar la demo y verificar, se sube a GitHub Pages (por ejemplo la rama
-`main` / carpeta `docs`, o Actions, igual que Komandi). No hay build paso previo: `index.html` se sirve tal cual.
+La landing es estática y se publica con **GitHub Pages** desde la rama `main`, raíz del repositorio
+(`legacy` build, sin Actions). No hay paso de build: `index.html` se sirve tal cual.
+
+```bash
+cd Quando-Landing
+git add -A && git commit -m "..." && git push origin main
+# GitHub Pages reconstruye solo en ~1 min
+```
+
+El archivo `.nojekyll` evita que Pages procese el sitio con Jekyll. Tras publicar, comprueba:
+
+- <https://jedahee.github.io/Quando/> responde 200.
+- <https://jedahee.github.io/Quando/demo/> carga la demo.
+- `sitemap.xml` y `robots.txt` responden.
+
+Antes de publicar cambios: regenera la demo (`cd ../base && node build-demo.js`) y verifica en local.
