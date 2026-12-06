@@ -8,7 +8,7 @@
     nombre: 'Quando',
     email: 'quandocitas@gmail.com',
     rrss: {
-      instagram: 'https://www.instagram.com/quandoapp'
+      instagram: 'https://www.instagram.com/quandocitas'
     },
     horario: '10:00 a 20:00',
     url: 'https://jedahee.github.io/Quando/',

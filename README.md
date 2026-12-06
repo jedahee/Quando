@@ -72,7 +72,7 @@ Los datos de contacto salen de `SITIO` en `app.js` y se aplican a la tarjeta
 de contacto y al pie de la landing:
 
 - **Email**: `quandocitas@gmail.com`
-- **Instagram**: [@quandoapp](https://www.instagram.com/quandoapp)
+- **Instagram**: [@quandocitas](https://www.instagram.com/quandocitas)
 
 Son los mismos que los de Komandi sustituyendo el nombre por «quando».
 
