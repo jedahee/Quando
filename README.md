@@ -71,7 +71,7 @@ buscar dentro del vídeo ni reiniciar el bucle. `server.py` es multihilo y sí l
 Los datos de contacto salen de `SITIO` en `app.js` y se aplican a la tarjeta
 de contacto y al pie de la landing:
 
-- **Email**: `quandoapp@gmail.com`
+- **Email**: `quandocitas@gmail.com`
 - **Instagram**: [@quandoapp](https://www.instagram.com/quandoapp)
 
 Son los mismos que los de Komandi sustituyendo el nombre por «quando».

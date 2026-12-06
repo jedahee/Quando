@@ -6,7 +6,7 @@
    * ------------------------------------------------------------------ */
   var SITIO = {
     nombre: 'Quando',
-    email: 'quandoapp@gmail.com',
+    email: 'quandocitas@gmail.com',
     rrss: {
       instagram: 'https://www.instagram.com/quandoapp'
     },
