@@ -62,11 +62,18 @@ zoom, cursor animado y fundidos (ver `assets/video/README.md`).
 No uses `python3 -m http.server`: no responde a peticiones `Range`, y entonces el navegador no puede
 buscar dentro del vídeo ni reiniciar el bucle. `server.py` es multihilo y sí las soporta.
 
+## Contacto
+
+Los datos de contacto salen de `SITIO` en `app.js` y se aplican a la tarjeta
+de contacto y al pie de la landing:
+
+- **Email**: `quandoapp@gmail.com`
+- **Instagram**: [@quandoapp](https://www.instagram.com/quandoapp)
+
+Son los mismos que los de Komandi sustituyendo el nombre por «quando».
+
 ## Pendiente antes de publicar
 
-- **WhatsApp real**: en `app.js`, `SITIO.whatsapp = '34000000000'` es un número de ejemplo; sustitúyelo
-  por el definitivo (afecta a las tarjetas de contacto y al pie).
-- **Email**: en `app.js`, `SITIO.email = 'hola@quando.es'` es provisional.
 - **URL definitiva**: `SITIO.url` y las meta etiquetas `og:url`, `canonical` y `sitemap.xml` apuntan a
   `https://jedahee.github.io/Quando/`. Si se usa el dominio `quando.es` (ver `../docs/hosting-tiendas.md`),
   hay que cambiarlas.

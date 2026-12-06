@@ -6,8 +6,10 @@
    * ------------------------------------------------------------------ */
   var SITIO = {
     nombre: 'Quando',
-    email: 'hola@quando.es',
-    whatsapp: '34000000000',            // ← número real para el enlace wa.me
+    email: 'quandoapp@gmail.com',
+    rrss: {
+      instagram: 'https://www.instagram.com/quandoapp'
+    },
     horario: '10:00 a 20:00',
     url: 'https://jedahee.github.io/Quando/',
     demo: 'demo/index.html?v=20261102d', // ← generado por base/build-demo.js
@@ -23,10 +25,6 @@
       }
     }
   };
-
-  function waUrl(txt) {
-    return 'https://wa.me/' + SITIO.whatsapp + '?text=' + encodeURIComponent(txt);
-  }
 
   document.querySelectorAll('[data-email]').forEach(function (a) {
     a.href = 'mailto:' + SITIO.email +
@@ -52,8 +50,8 @@
 
   document.querySelectorAll('[data-rrss]').forEach(function (a) {
     var red = a.getAttribute('data-rrss');
-    if (red === 'whatsapp') {
-      a.href = waUrl(SITIO.mensaje);
+    if (SITIO.rrss[red]) {
+      a.href = SITIO.rrss[red];
       a.target = '_blank';
       a.rel = 'noopener';
     }
