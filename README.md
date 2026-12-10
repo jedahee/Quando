@@ -11,13 +11,14 @@ previa). Es más corta que la de Komandi, con el embudo **folleto → QR → lan
 
     index.html              ← landing (secciones: hero con vídeo, negocios, beneficios, cómo funciona,
                                panel, precios, FAQ, contacto)
+    manifest.webmanifest    ← manifiesto para instalar la landing como app web
     styles.css              ← paleta de Quando (violeta #7c3aed sobre #16102a), sin restos de Komandi
     app.js                  ← reveal al hacer scroll, CTA flotante, FAQ, enlaces de contacto
     server.py               ← servidor local con soporte HTTP Range (necesario para el vídeo)
     robots.txt
     sitemap.xml
     assets/
-      logo.svg, logo.png, favicon-32.png, favicon.png, og-1200x630.jpg
+      logo.svg, logo.png, pwa-192.png, pwa-512.png, favicon-32.png, favicon.png, og-1200x630.jpg
       capturas/*.webp       ← capturas de la demo (móvil 390×844 @2x)
       video/                ← quando-demo.mp4 (vídeo del héroe) y su póster
       vendor/swiper/        ← Swiper local (sin CDN) — sin usar: la galería se eliminó
